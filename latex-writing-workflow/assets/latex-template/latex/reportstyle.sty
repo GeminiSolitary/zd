@@ -1,0 +1,41 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{reportstyle}[2026/11/16 Chinese course and technical reports]
+\RequirePackage[margin=20mm,headheight=15pt,footskip=20pt]{geometry}
+\RequirePackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\setsansfont{TeX Gyre Heros}
+\setmonofont{Consolas}
+\RequirePackage{amsmath,amssymb,booktabs,tabularx,array,graphicx,xcolor,tikz,caption,fancyhdr,enumitem}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc}
+\definecolor{ink}{HTML}{18334E}
+\definecolor{pale}{HTML}{EEF3F8}
+\definecolor{accent}{HTML}{316A80}
+\ctexset{section={format=\heiti\zihao{4},beforeskip=12pt,afterskip=6pt},subsection={format=\heiti\zihao{-4},beforeskip=9pt,afterskip=4pt}}
+\linespread{1.16}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{2em}
+\setlist[itemize]{leftmargin=2em,itemsep=3pt,topsep=4pt}
+\setlist[enumerate]{leftmargin=2em,itemsep=3pt,topsep=4pt}
+\renewcommand{\arraystretch}{1.18}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\captionsetup{font=small,labelsep=quad,skip=5pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\ReportCourseLine}
+\fancyhead[R]{\small\ReportShortTitle}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\raggedbottom
+\graphicspath{{figures/}}
+% 独立段落，全文加粗，无底色；仅在论述需要时调用。
+\newcommand{\method}[1]{\par\noindent\textbf{方法概括：#1}\par}
+\newcommand{\reportabstract}[1]{\noindent\textbf{摘要：}#1\par}
+\newcommand{\reportkeywords}[1]{\noindent\textbf{关键词：}#1\par}
+\newcommand{\makereporttitle}{%
+  \thispagestyle{plain}
+  \begin{center}
+  {\heiti\fontsize{20pt}{27pt}\selectfont\ReportTitle\par}
+  \vspace{5pt}
+  {\small\ReportCourseLine\ReportIdentity}
+  \end{center}\vspace{3pt}}

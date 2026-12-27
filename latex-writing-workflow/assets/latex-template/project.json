@@ -1,0 +1,11 @@
+{
+  "title": "报告标题",
+  "author": "",
+  "student_id": "",
+  "course": "课程名称",
+  "report_type": "课程报告",
+  "short_title": "",
+  "output_name": "报告.pdf",
+  "bibliography": false,
+  "pages": null
+}

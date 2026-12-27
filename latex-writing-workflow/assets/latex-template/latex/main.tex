@@ -1,0 +1,18 @@
+\documentclass[UTF8,zihao=-4,fontset=windows,a4paper]{ctexart}
+% project-meta.tex 由构建脚本根据 project.json 生成，不手工重复填写。
+\input{project-meta.tex}
+\usepackage{reportstyle}
+\ifReportBibliography
+  \usepackage[backend=biber,style=gb7714-2015,sorting=none,gbpub=false,doi=true,url=false,isbn=false]{biblatex}
+  \addbibresource{references.bib}
+\fi
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdftitle={\ReportTitle},pdfauthor={\ReportAuthor}}
+\begin{document}
+\makereporttitle
+\input{abstract.tex}
+\input{sections/body.tex}
+\ifReportBibliography
+  \printbibliography[heading=bibintoc,title={参考文献}]
+\fi
+\end{document}

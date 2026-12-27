@@ -1,0 +1,13 @@
+.work/
+delivery/
+__pycache__/
+*.pyc
+*.log
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.pdf

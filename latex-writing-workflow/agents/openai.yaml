@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文 LaTeX 报告工作流"
+  short_description: "从项目材料撰写和修订中文报告，安全初始化模板并编译、检查及交付 PDF"
+  default_prompt: "使用 $latex-writing-workflow 根据作业目录中的材料编写或修订报告，完成编译和逐页排版检查。"
